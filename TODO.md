@@ -7,10 +7,9 @@
     -->http://news.naver.com/main/read.nhn?oid=%d[3]&sid1=%d[3]&aid=%d[10]&mid=%s[3]&cid=%d[6]&mode=%s[2]&nh=%d[+]
 
 * DOM Node 패턴식 추출 : 향후 Document내에 유사 군집 Context 추출에 활용
+
+* 추출 규칙 : Node Index, Template Node stone, Element Path and etc
  
-
-
-
 2. Viewer based on D3
 3. Analyzer based on MR
 4. Crawler base on Distributed mode
