@@ -4,6 +4,6 @@
  * WebPage Index 및 개인화 Ranking algorithm 적용 
  * WebShow : Show UI base on D3
  * 연관 분석 로직 적용
-  * 뉴스의 변화와 주가 흐름 상관 관계
- * 유사관심사 사용자 그룹
+   * 뉴스의 변화와 주가 흐름 상관 관계
+   * 유사관심사 사용자 그룹
 
