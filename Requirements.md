@@ -10,4 +10,4 @@
 
 * WebShow
  - Web(D3)기반의 UI로 실시간으로 갱신되는 News에 해당하는 내용을 User Profile 기반으로 출력
-  - 관심 단어 조합 / New Anchor Text
+ - 관심 단어 조합 / New Anchor Text
