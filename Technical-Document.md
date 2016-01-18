@@ -13,7 +13,7 @@
     * Customized UI 구성을 위한 meta 기반 contents의 추출
  * 방식
     * 동일값을 가지는 TextNode는 Duplicated 처리(제거)
-    * TBD
+    * 비링크 군집 추출후 최근접 고정 TextNode or Element 추출
 
  * URL에 패턴식(정규식 변형) 추출 : 향후 유사 Template Page 추출에 활용
 
