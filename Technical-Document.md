@@ -1,3 +1,12 @@
+0. User Profiling (사용자 관심사 수집)
+ * 개요
+    * 서비스상 제공되는 모든 사용자의 Action(클릭, 저장, 페이지 점유시간 등)을 기록하여 사용자 관심사의 Modeling
+    * 모델링된 데이터를 기반으로 Contents 추천
+ * 방식 (원칙)
+    * 사용자의 클릭이 발생한 Anchor Text에 최상위 우선순위 부여
+    * Anchor Text와 해당 Linked Page의 본문의 연관 분석 : 단어와 단어간 복수 발생시의 관심 수치(Link Weight 값 추출 필요)
+    * 기본적으로 Hadoop Map-Reduce BatchJob으로 처리
+
 1. Contents extractor from web page (웹페이지 본문 추출)
  * 목적
     * Index시 본문영역만을 적용하여 페이지 내용 추출의 정확도 향상
@@ -7,10 +16,11 @@
     * TBD
 
  * URL에 패턴식(정규식 변형) 추출 : 향후 유사 Template Page 추출에 활용
+
  (ex.1)http://news.chosun.com/site/data/html_dir/2015/12/27/2015122700214.html
     -->http://news.chosun.com/site/data/html_dir/%d[4]/%d[2]/%d[2]/%d[+].html
  (ex.2)http://news.naver.com/main/read.nhn?oid=018&sid1=101&aid=0003435915&mid=shm&cid=428288&mode=LSD&nh=20151227114901
-    -->http://news.naver.com/main/read.nhn?oid=%d[3]&sid1=%d[3]&aid=%d[10]&mid=%s[3]&cid=%d[6]&mode=%s[2]&nh=%d[+]
+    -->http://news.naver.com/main/read.nhn?oid=%d[3]&sid1=%d[3]&aid=%d[10]&mid=%s[3]&cid=%d[6]&mode=%s[2]&nh=%d[+]'
 
  * DOM Node 패턴식 추출 : 향후 Document내에 유사 군집 Context 추출에 활용
     * 추출 규칙 : Node Index, Template Node stone, Element Path and etc
