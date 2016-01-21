@@ -13,9 +13,15 @@
     * Customized UI 구성을 위한 meta 기반 contents의 추출
  * 방식
     * 동일값을 가지는 TextNode는 Duplicated 처리(제거)
-    * 비링크 군집 추출후 최근접 고정 TextNode or Element 추출
+    * 비링크 군집 추출후 최근접 고정 TextNode or Element 추출 (인접 Node에 대한 Group화)
+    * Page Template 추출 (meta, 제목, 본문 등 추출)
 
- * URL에 패턴식(정규식 변형) 추출 : 향후 유사 Template Page 추출에 활용
+ * 기술정리) 변동 가능한 Node 제거
+    * 중복 확인을 위한 Hbase 테이블 Key 디자인
+       * [node_path]|[text_value]
+       * [node_path_pattern]|[??_value]
+ 
+ * 기술정리) URL에 패턴식(정규식 변형) 추출 : 향후 유사 Template Page 추출에 활용
 
  (ex.1)http://news.chosun.com/site/data/html_dir/2015/12/27/2015122700214.html
     -->http://news.chosun.com/site/data/html_dir/%d[4]/%d[2]/%d[2]/%d[+].html
