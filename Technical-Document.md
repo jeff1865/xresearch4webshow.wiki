@@ -21,8 +21,8 @@
     * 대상 Node는 Unlinked TextNode
     * 중복 확인을 위한 Hbase 테이블 Key 디자인 
        * 결정요소 : site_id, url, url_pattern, node_path, node_path_pattern, data and etc
-       * [node_path]|[text_value]
-       * [node_path_pattern]|[??_value]
+       * Table Key : [url_pattern]|[node_path]|[text_value]
+       * Template 추출요소 : node_path_pattern, nearest_node_stone, ex_node
  
  * 기술정리) URL에 패턴식(정규식 변형) 추출 : 향후 유사 Template Page 추출에 활용
 
