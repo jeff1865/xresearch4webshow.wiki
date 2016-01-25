@@ -37,17 +37,17 @@
 
 2. Viewer based on D3
  * Use Case Flow #1 : 개인화 뉴스 추천
-   1. Seed URL
-   2. 신규 Anchor Text
-   3. URL(related Anchor Text) meta summary
-   4. Show News (with News Recommendation)
-   5. User Click
-   6. Update & Revise User Profile
+    1. Seed URL
+    2. 신규 Anchor Text
+    3. URL(related Anchor Text) meta summary
+    4. Show News (with News Recommendation)
+    5. User Click
+    6. Update & Revise User Profile
  * Use Case Flow #2 : News Show
-   1. Seed URL
-   2. 신규 Anchor Text
-   3. URL(related Anchor Text) meta summary
-   4. Show News (mode2 : Weighted Words and Images)
+    1. Seed URL
+    2. 신규 Anchor Text
+    3. URL(related Anchor Text) meta summary
+    4. Show News (mode2 : Weighted Words and Images)
 
 3. Analyzer based on MR
 4. Crawler base on Distributed mode
