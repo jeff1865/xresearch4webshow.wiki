@@ -44,12 +44,17 @@
     4. Show News (with News Recommendation)
     5. User Click
     6. Update & Revise User Profile
+
  * Use Case Flow #2 : News Show
     1. Seed URL
     2. 신규 Anchor Text
     3. URL(related Anchor Text) meta summary
     4. Show News (mode2 : Weighted Words and Images)
-
+ 
+ * 주요 기술 분석
+    * 한글 형태소 분석을 통한 단어 추출 및 단어간 weight 추출
+    * 문서 축약, 주제 문장 추출
+ 
 3. Analyzer based on MR
 4. Crawler base on Distributed mode
 5. Inverse Linker
