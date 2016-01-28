@@ -16,7 +16,8 @@
     * 동일값을 가지는 TextNode는 Duplicated 처리(제거)
     * 비링크 군집 추출후 최근접 고정 TextNode or Element 추출 (인접 Node에 대한 Group화)
     * Page Template 추출 (meta, 제목, 본문 등 추출)
-
+ * 데이터 처리 Flow
+   ![CrawlFlow.jpg](https://github.com/jeff1865/xresearch4webshow/blob/master/imageInWiki/CrawlFlow.jpg)
  * 기술정리) 변동 가능한 Node 제거
     * 대상 Node는 Unlinked TextNode
     * 중복 확인을 위한 Hbase 테이블 Key 디자인 
