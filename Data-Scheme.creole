@@ -1,8 +1,8 @@
 * SeedList
- * Sd : string (seed url) // key
- * id : long (seed ID)
- * author : string
- * created : timestamp
+** Sd : string (seed url) // key
+** id : long (seed ID)
+** author : string
+** created : timestamp
 |=uu|=uu|
 |aa|sd|
 |123|sss|
