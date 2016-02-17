@@ -37,7 +37,7 @@
 |=CQ|=type|=key|=desc|=etc|
 |-|string|O|[id]_[reversed timestamp]||
 |ac|string|x|anchor text||
-|url|string|x|linked URL||
+|url|string|x|Link URL|FK of NewsSummary|
 |ecn|int|x|extra info||
 |ecr_n|string|X|[type]:[cont];..||
 
