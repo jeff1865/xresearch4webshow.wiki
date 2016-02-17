@@ -33,7 +33,7 @@
 ----
 
 
-* newslist
+* NewsList
 |=CQ|=type|=key|=desc|=etc|
 |-|string|O|[id]_[reversed timestamp]||
 |ac|string|x|anchor text||
@@ -45,7 +45,7 @@
 ----
 
 
-* newsSummary
+* NewsSummary
 |=CQ|=type|=key|=desc|=etc|
 |-|string|O|Link URL||
 |ac|string|X|Anchor Text||
