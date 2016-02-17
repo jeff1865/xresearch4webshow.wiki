@@ -1,33 +1,53 @@
 * SeedList
-** Sd : string (seed url) // key
-** id : long (seed ID)
-** author : string
-** created : timestamp
-|=uu|=uu|
-|aa|sd|
-|123|sss|
-|aa|sd|
-|123|sss|
+|=CQ|=type|=key|=desc|=etc|
+|-|string|O|Seed URL(absolute path)||
+|sid|long|X|seed ID||
+|ath|string|X|User Identifier||
+|crd|timestamp|X|created datetime||
+
+
+----
+
 
 * User
- * TBD
+** TBD
+
+
+----
+
 
 * DocTemplate
- * pUrl : string // key
- * Sd : string (seed) // fkey
- * fcr : string (contents filter rule)
-  
+|=CQ|=type|=key|=desc|=etc|
+|-|string|O|Patterned URL||
+|sid|string|X|Seed ID||
+|cft|string|X|Content Filter Rule||
+
+
+----
+
+
 * DocTemplateTemp
- * TBD
+** TBD
+
+
+----
+
 
 * newslist
- * id_reversedTimestamp : string // key
- * ac : string
- * url : string
- * ecn : ing (etc count)
- * etc_n : string
+|=CQ|=type|=key|=desc|=etc|
+|-|string|O|[id]_[reversed timestamp]||
+|ac|string|x|anchor text||
+|url|string|x|linked URL||
+|ecn|int|x|extra info||
+|ecr_n|string|X|[type]:[cont];..||
+
+
+----
+
 
 * newsSummary
- * anchor
- * url
- * filtered contents
+|=CQ|=type|=key|=desc|=etc|
+|-|string|O|Link URL||
+|ac|string|X|Anchor Text||
+|fc|string|X|Filtered Contetns||
+|tl|string|X|Title of Document||
