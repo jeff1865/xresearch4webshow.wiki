@@ -1,6 +1,16 @@
-* 실시간 Crawling
-** 목적 : 사용자가 지정한 관심 Page에 대한 지속 모니터링 (뉴스, 게시판 등)
-** 사용자가 등록한 Seed URL의 단일 Page(depth=0)에서 신규 URL과 AnchorText 만을 추출
+* **실시간 Crawling**
+** 목적
+*** 사용자가 지정한 관심 Page(뉴스, 게시판 등)에 대한 지속 모니터링 및 Page축약 제공 
+** 기본원리
+*** 사용자가 등록한 Seed URL의 단일 Page(depth=0)에서 신규 URL과 AnchorText 만을 추출
+*** 추출된 신규 URL을 기존 추출된 문서 Template 추출 Rule에 따라 Meta data를 추출 
+** Business Flow
+*** TBD
  
-* Batch Crawling
-** TBD
+* **Batch Crawling**
+** 목적
+*** 사용자가 지정한 Seed URL
+** 기본원리
+*** TBD
+** Business Flow
+*** TBD
