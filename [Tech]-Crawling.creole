@@ -5,12 +5,13 @@
 *** 사용자가 등록한 Seed URL의 단일 Page(depth=0)에서 신규 URL과 AnchorText 만을 추출
 *** 추출된 신규 URL을 기존 추출된 문서 Template 추출 Rule에 따라 Meta data를 추출 
 ** Business Flow
-*** TBD
+*** Page 변화율을 감안한 특점시점 Crawling 적용
  
 * **Batch Crawling**
 ** 목적
-*** 사용자가 지정한 Seed URL
+*** 사용자가 지정한 Seed URL을 참조하거나 연관 정보 수집 등 대량의 Page의 수집 처리가 필요한 경우  
 ** 기본원리
+*** HBase Map-Reduce 적용
 *** TBD
 ** Business Flow
 *** TBD
