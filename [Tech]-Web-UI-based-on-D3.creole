@@ -1,0 +1,17 @@
+*Use Case Flow #1 : 개인화 뉴스 추천
+**Seed URL
+**신규 Anchor Text
+**URL(related Anchor Text) meta summary
+**Show News (with News Recommendation)
+**User Click
+**Update & Revise User Profile
+
+*Use Case Flow #2 : News Show
+**Seed URL
+**신규 Anchor Text
+**URL(related Anchor Text) meta summary
+**Show News (mode2 : Weighted Words and Images)
+
+*주요 기술 분석
+**한글 형태소 분석을 통한 단어 추출 및 단어간 weight 추출
+**문서 축약, 주제 문장 추출
