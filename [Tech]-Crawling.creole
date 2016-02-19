@@ -11,7 +11,8 @@
 ** 목적
 *** 사용자가 지정한 Seed URL을 참조하거나 연관 정보 수집 등 대량의 Page의 수집 처리가 필요한 경우  
 ** 기본원리
-*** HBase Map-Reduce 적용
-*** TBD
+*** HBase Map-Reduce 적용 (Crawl --> Inversed Link --> Index --> 개인화 정보 추출등)
+*** Seed 상에서 추출된 Meta 정보와 연관된 Page 혹은 인접 Page 추출
+*** Inverted Link를 추출하여 Anchor Text 및 Meta 정보의 확장
 ** Business Flow
-*** TBD
+*** 특정 시간 주기로 Crawling Job 수행(batch)
