@@ -25,3 +25,8 @@
 * DOM Node 패턴식 추출 : 향후 Document내에 유사 군집 Context 추출에 활용
 ** 추출 규칙 : Node Index, Template Node stone, Element Path and etc
 ** 페이지내에서 공통적으로 등장하는 Element 및 TextNode를 offset stone으로 활용
+
+* Document Template 추출 규칙 (DTWR : Document Template Wrapping Rule)
+** 정의 : 문서의 Meta 영역(제목, head meta, 본문, 리플, 날짜, 기타 정보) 추출을 위한 문서상 경로 정의식 (XPath와 개념 유사)
+** 규칙 문법 (예시)
+TBD
