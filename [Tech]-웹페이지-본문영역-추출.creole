@@ -29,4 +29,9 @@
 * Document Template 추출 규칙 (DTWR : Document Template Wrapping Rule)
 ** 정의 : 문서의 Meta 영역(제목, head meta, 본문, 리플, 날짜, 기타 정보) 추출을 위한 문서상 경로 정의식 (XPath와 개념 유사)
 ** 규칙 문법 (예시)
-TBD
+*** title>html:0/head:6/title:0/#text
+*** timestamp>html:1/body:8/div:0/div:0/div:2/div:3/div:2/div:1/div:0/span:*/#text(:Timestamp);
+*** contents>
+text.inc(html:1/body:8/div:0/div:0/div:2/div:3/div:2/div:1/div:0/span:*/#text;);
+range.start(...);range.end(...);text.exc(...);
+*** reply> group(html:1/body:8/div:0/div:0/div:2/div:3/div:7/div:*/div:0/div:0/div:0/ul:0/li:0/span:0/#text; html:1/body:8/div:0/div:0/div:2/div:3/div:7/div:*/div:0/div:0/div:0/ul:1/li:0/#text(:Timestamp); html:1/body:8/div:0/div:0/div:2/div:3/div:7/div:*/div:0/div:1/div:0/#text; html:1/body:8/div:0/div:0/div:2/div:3/div:7/div:*/div:0/div:2/textarea:0/#text;)
