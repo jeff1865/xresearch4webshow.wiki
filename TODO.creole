@@ -1,0 +1,5 @@
+* 2016/2/29
+** WebPage Meta 추출을 위한 Wrapper 완성
+** Seed의 실시간 Cycle 처리
+
+* TBD
