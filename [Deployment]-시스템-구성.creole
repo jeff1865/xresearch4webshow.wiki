@@ -1,0 +1,6 @@
+* 시스템 구조 (Deployment 관점)
+** 시스템은 3계층 (Presentation Layer, Control Layer, Data Layer)으로 구성
+** 각 Node는 물리 서버의 단위로 향후 부하 수준에 따라 확장이 가능한 형태
+** 사용자의 short-term 관심사를 추출하기 위하여 사용자의 즉각적인 행위를 Memcached에 기록하여 분석
+** SeeleCore는 UI로 부터 발생하는 User Action 수집 및 시스템 전반의 Data Flow, Component Scheduling을 담당
+{{https://github.com/jeff1865/xresearch4webshow/blob/master/imageInWiki/XBase_System_Architecture.jpg}}
