@@ -35,3 +35,30 @@
 text.inc(html:1/body:8/div:0/div:0/div:2/div:3/div:2/div:1/div:0/span:*/#text;);
 range.start(...);range.end(...);text.exc(...);
 *** reply> group(html:1/body:8/div:0/div:0/div:2/div:3/div:7/div:*/div:0/div:0/div:0/ul:0/li:0/span:0/#text; html:1/body:8/div:0/div:0/div:2/div:3/div:7/div:*/div:0/div:0/div:0/ul:1/li:0/#text(:Timestamp); html:1/body:8/div:0/div:0/div:2/div:3/div:7/div:*/div:0/div:1/div:0/#text; html:1/body:8/div:0/div:0/div:2/div:3/div:7/div:*/div:0/div:2/textarea:0/#text;)
+
+* 본문 추출 예제
+
+TBD
+
+----
+
+[2016-03-08 20:14:28] 10-->0000005|9223370579419163915|null|네이버 앱들 쓰시나요?|http://clien.net/cs2/bbs/board.php?bo_table=park&wr_id=44914815|null|null|null|
+[2016-03-08 20:14:28] Process identifier=hconnection-0x710f4dc7 connecting to ZooKeeper ensemble=localhost:2181
+[2016-03-08 20:14:28] Initiating client connection, connectString=localhost:2181 sessionTimeout=90000 watcher=hconnection-0x710f4dc70x0, quorum=localhost:2181, baseZNode=/hbase
+[2016-03-08 20:14:28] Opening socket connection to server localhost/0:0:0:0:0:0:0:1:2181. Will not attempt to authenticate using SASL (unknown error)
+[2016-03-08 20:14:28] Socket connection established to localhost/0:0:0:0:0:0:0:1:2181, initiating session
+[2016-03-08 20:14:28] Session establishment complete on server localhost/0:0:0:0:0:0:0:1:2181, sessionid = 0x15355b344d7002a, negotiated timeout = 40000
+[2016-03-08 20:14:28] Node Size :10
+[2016-03-08 20:14:28] Contents(Filtered) :네이버 카페에 자주 들락거리게되서
+모바일 웹으로 들어가면 진짜 쓰레기처럼 만들어놨더군요
+일부로 앱으로 들어오게 유도한게 한둘이아니네요
+근데 악명도 높고 그래서 리소르 무쟈게 먹는다는등...
+일부러 앱으로 유도하는것도 짱나서 오기로 안쓰고있었는데
+오늘 먼가 바뀌더니 웹에서 게시판선택하려면
+오른쪽 구석에 쳐박아버렸더군요 중앙에서 약간왼쪽에잇던걸
+한손으로 절대 불가.... 앱깔라는뜻인가봅니다
+네이버앱들 쓰시나요?
+from CV
+----
+
+TBD
