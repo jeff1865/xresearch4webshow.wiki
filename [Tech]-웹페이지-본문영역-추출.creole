@@ -36,7 +36,7 @@ text.inc(html:1/body:8/div:0/div:0/div:2/div:3/div:2/div:1/div:0/span:*/#text;);
 range.start(...);range.end(...);text.exc(...);
 *** reply> group(html:1/body:8/div:0/div:0/div:2/div:3/div:7/div:*/div:0/div:0/div:0/ul:0/li:0/span:0/#text; html:1/body:8/div:0/div:0/div:2/div:3/div:7/div:*/div:0/div:0/div:0/ul:1/li:0/#text(:Timestamp); html:1/body:8/div:0/div:0/div:2/div:3/div:7/div:*/div:0/div:1/div:0/#text; html:1/body:8/div:0/div:0/div:2/div:3/div:7/div:*/div:0/div:2/textarea:0/#text;)
 
-* 본문 추출 예제
+* Demo (본문 추출)
 
 TBD
 
