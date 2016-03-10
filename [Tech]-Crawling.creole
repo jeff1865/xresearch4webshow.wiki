@@ -18,6 +18,9 @@
 #### [userProfile:HTable]에서 Profile과 News 데이터간 유사도 분석을 통화 개인화 정보 추출 --> [userNews:HTable] 갱신 
 ** Job Model에 의한 처리방식
 *** TBD
+
+** Demo (Page Crawling)
+*** TBD
  
 * **Batch Crawling**
 ** 목적
